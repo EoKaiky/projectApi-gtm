@@ -3,3 +3,5 @@ DB_PORT=5432
 DB_NAME=payments
 DB_USER=payments_app
 DB_PASSWORD=01022222
+GATEWAY_BASE_URL=https://www.juntosefaz.com.br/gateway/api/v1
+GATEWAY_TOKEN=your_staging_token_here
